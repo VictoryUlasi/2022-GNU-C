@@ -1,0 +1,26 @@
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$ cat envScript.sh
+#!/bin/bash
+# The first line, called 'shebang - #!,' indicates use the bash shell to evaluate the script.
+# !/bin/perl would have requested use of Perl to evaluate the script.
+#Usually lines beginning with a pound sign are comments.
+echo "Welcome to COSC2347 C executing on host $HOSTNAME running $OSTYPE."
+echo "Your user id is $USER in home directory $HOME."
+echo "Your system is executing version $BASH_VERSION."
+echo "Your current path is $PATH, present working directory $PWD."
+echo "Your previous working directory was $OLDPWD."
+echo "The process ID of the interpreter (or script) $PPID "
+#  "with $# arguments accessible as $0, $1, $2, ... "
+
+sleep 20
+echo "After a 20 second nap, you have been running $SECONDS seconds."
+exit
+
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$ ./envScript.sh
+Welcome to COSC2347 C executing on host victoryulasi-virtual-machine running linux-gnu.
+Your user id is victoryulasi in home directory /home/victoryulasi.
+Your system is executing version 5.1.16(1)-release.
+Your current path is /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin, present working directory /home/victoryulasi/Desktop/code.
+Your previous working directory was .
+The process ID of the interpreter (or script) 2773 
+After a 20 second nap, you have been running 20 seconds.
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$

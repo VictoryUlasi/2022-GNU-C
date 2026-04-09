@@ -1,0 +1,6 @@
+FICA_RATE: 7.1
+FICA_LIMIT: 110100
+
+Enter FICA RATE as percentage (4.2,7.0,10.6)
+Enter FICA LIMIT as integer (100000,200000,450789)
+Leave One Space between Semicolon and Entry

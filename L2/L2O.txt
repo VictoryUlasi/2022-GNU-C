@@ -1,0 +1,69 @@
+                                     ACME Sports Inc. 
+                            "We are the best, you use the best!"
+
+Data-ID    Given      Surname    DEPT       NEW YTD($)   GROSS($)   FICA Tax     NET($)
+ 
+6          Harris     Zachery    Acct       $ 110100.00 $    529.60 $      0.00 $    529.60 
+10         Khan       Christian  Acct       $  66600.00 $   1809.34 $    128.46 $   1680.87 
+22         Heinrich   Drake      Acct       $  36600.00 $    100.00 $      7.10 $     92.90 
+24         Ray        Nichols    Acct       $ 110090.00 $   1515.71 $      0.71 $   1515.00 
+13         Henry      Chad       Acct       $   1358.34 $   1196.63 $     84.96 $   1111.67 
+
+Page Totals: $                                             5151.28 $    221.23 $   4930.04 
+                                       Page 1
+--------------------------------------------------------------------------------------- 
+ 
+                                        ACME. 
+
+Data-ID    Given      Surname    DEPT       NEW YTD($)   GROSS($)   FICA Tax     NET($)
+ 
+5          Fleming    Izaiah     DP         $ 110090.00 $     10.00 $      0.71 $      9.29 
+
+Page Totals: $                                               10.00 $      0.71 $      9.29 
+                                       Page 2
+--------------------------------------------------------------------------------------- 
+ 
+                                        ACME. 
+
+Data-ID    Given      Surname    DEPT       NEW YTD($)   GROSS($)   FICA Tax     NET($)
+ 
+3          Ulasi      Victory    Mgt        $ 673478.31 $   7502.40 $      0.00 $   7502.40 
+1          Bahr       Ethan      Mgt        $ 134234.34 $   5435.74 $      0.00 $   5435.74 
+
+Page Totals: $                                            12938.14 $      0.00 $  12938.14 
+                                       Page 3
+--------------------------------------------------------------------------------------- 
+ 
+                                        ACME. 
+
+Data-ID    Given      Surname    DEPT       NEW YTD($)   GROSS($)   FICA Tax     NET($)
+ 
+4          Mudd       Jonathan   Sales      $  11345.22 $   2573.10 $    182.69 $   2390.41 
+12         Stafford   Dawson     Sales      $    234.56 $    683.08 $     48.50 $    634.59 
+17         Franks     Ashlynn    Sales      $   2342.34 $   1504.44 $    106.82 $   1397.62 
+7          Mcintyre   Hadyn      Sales      $  67000.00 $   1369.20 $     97.21 $   1271.99 
+
+Page Totals: $                                             6129.83 $    435.22 $   5694.61 
+                                       Page 4
+--------------------------------------------------------------------------------------- 
+ 
+                                        ACME. 
+
+Data-ID    Given      Surname    DEPT       NEW YTD($)   GROSS($)   FICA Tax     NET($)
+ 
+86         Wong       Paul       Inven      $  12345.78 $    529.60 $     37.60 $    492.00 
+66         Smith      Damon      Inven      $ 109998.75 $   5859.34 $      7.19 $   5852.15 
+51         Olivarez   Jonathn    Inven      $ 206600.00 $    100.00 $      0.00 $    100.00 
+38         Meyers     Rebecca    Inven      $  78342.00 $   1885.28 $    133.85 $   1751.42 
+
+Page Totals: $                                             8374.21 $    178.64 $   8195.57 
+                                       Page 5
+--------------------------------------------------------------------------------------- 
+ 
+                                  REPORT SUMMARY 
+
+Records Processed:  16
+Total Gross:        32603.46
+Total Net:          31767.65
+Total FICA:         835.81
+                                      Page 6

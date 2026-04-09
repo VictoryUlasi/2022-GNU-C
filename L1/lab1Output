@@ -1,0 +1,44 @@
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$ gcc lab1.c -o lab1
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$ ./lab1
+Enter Employee's First Name: Joe
+Enter Employee's Last Name: Smith
+Enter Employee's Number: 342
+Enter YTD: 100000
+Enter Gross Income: 500.31
+Terminate Entry? y/n: n
+Enter Employee's First Name: Sam
+Enter Employee's Last Name: Hopper
+Enter Employee's Number: 34256
+Enter YTD: 45.66
+Enter Gross Income: 7823.10
+Terminate Entry? y/n: n
+Enter Employee's First Name: Mary
+Enter Employee's Last Name: James
+Enter Employee's Number: 34
+Enter YTD: 125436.78
+Enter Gross Income: 9782
+Terminate Entry? y/n: n
+Enter Employee's First Name: Samantha
+Enter Employee's Last Name: Bearkat
+Enter Employee's Number: 785
+Enter YTD: 110100
+Enter Gross Income: 200.26
+Terminate Entry? y/n: n
+Enter Employee's First Name: Sammy
+Enter Employee's Last Name: Bearkat
+Enter Employee's Number: 437
+Enter YTD: 110000
+Enter Gross Income: 200.26
+Terminate Entry? y/n: y
+
+Line No.   Emp. No.   Given      Surname        YTD($)   GROSS($)   FICA Tax
+ 
+1          342        Joe        Smith       100000.00     500.31      21.01 
+2          34256      Sam        Hopper          45.66    7823.10     328.57 
+3          34         Mary       James       125436.78    9782.00       0.00 
+4          785        Samantha   Bearkat     110100.00     200.26       0.00 
+5          437        Sammy      Bearkat     110000.00     200.26       4.20 
+
+                                            Total:       18505.93     353.78
+victoryulasi@victoryulasi-virtual-machine:~/Desktop/code$ 
+
